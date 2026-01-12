@@ -1,0 +1,11 @@
+<svg width="220" height="60" viewBox="0 0 220 60" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0" y="5" width="50" height="50" rx="10" fill="#0f6f4a"></rect>
+  <path d="M25 15 L25 45 M10 30 L40 30" stroke="white" stroke-width="4"></path>
+
+  <text x="65" y="38" font-size="26" font-family="Segoe UI, sans-serif" fill="#0f6f4a" font-weight="700">
+    ASLAN
+  </text>
+  <text x="65" y="55" font-size="12" font-family="Segoe UI, sans-serif" fill="#34a853">
+    HOSPITAL
+  </text>
+</svg>
